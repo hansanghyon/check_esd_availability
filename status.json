@@ -1,26 +1,4 @@
 {
-  "open": [
-    "Bridlewood",
-    "Camey",
-    "Coyote Ridge",
-    "Flower Mound",
-    "Independence",
-    "Peters Colony"
-  ],
-  "closed": [
-    "Bluebonnet",
-    "Castle Hills",
-    "Donald",
-    "Ethridge",
-    "Forest Vista",
-    "Hebron Valley",
-    "Heritage",
-    "Hicks",
-    "Homestead",
-    "Memorial",
-    "Morningside",
-    "Old Settlers",
-    "Parkway",
-    "Wellington"
-  ]
+  "open": [],
+  "closed": []
 }
